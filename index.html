@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="index.css">
+    <title>Prayer Shutdown Scheduler</title>
+</head>
+
+<body>
+    <div>
+        <h2>Set Prayer Shutdown Times</h2>
+
+        <div class="prayer-times">
+            <label>Fajr:</label><input type="time" name="Fajr" class="prayer-time" data-prayer="Fajr"><br>
+            <label>Dhuhr:</label><input type="time" name="Dhuhr" class="prayer-time" data-prayer="Dhuhr"><br>
+            <label>Asr:</label><input type="time" name="Asr" class="prayer-time" data-prayer="Asr"><br>
+            <label>Maghrib:</label><input type="time" name="Maghrib" class="prayer-time" data-prayer="Maghrib"><br>
+            <label>Isha:</label><input type="time" name="Isha" class="prayer-time" data-prayer="Isha"><br>
+        </div>
+
+        <button id="setAllTimes">Set All</button>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,29 @@
+{
+  "name": "prayer-scheduler",
+  "version": "1.0.0",
+  "description": "An Electron app to auto-schedule PC shutdown at prayer times.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "auto-launch": "^5.0.6",
+    "node-schedule": "^2.1.1"
+  },
+  "devDependencies": {
+    "electron": "^37.2.5",
+    "electron-builder": "^23.6.0"
+  },
+  "build": {
+    "appId": "com.yourdomain.prayerscheduler",
+    "win": {
+      "target": "nsis",
+      "icon": "assets/tray.ico"
+    }
+  }
+}
